@@ -1,0 +1,6 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+pydantic>=2.5
+pytest>=8.0
+# Only needed for the optional local real-model eval (--real-model):
+# torch>=2.2
+# transformers>=4.44

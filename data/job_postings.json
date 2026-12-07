@@ -1,0 +1,62 @@
+[
+  {
+    "id": "jp01",
+    "text": "Senior Backend Engineer at Northwind Traders, Berlin. We are hiring a senior backend engineer to work on our payments platform. This is a hybrid role with 2 days per week in our Berlin office. Salary range EUR 78,000-95,000 per year. You should know Python, PostgreSQL, Redis and Docker.",
+    "gold": {"title": "Senior Backend Engineer", "company": "Northwind Traders", "location": "Berlin", "remote": "hybrid", "salary_min": 78000, "salary_max": 95000, "skills": ["Python", "PostgreSQL", "Redis", "Docker"]}
+  },
+  {
+    "id": "jp02",
+    "text": "Data Scientist (fully remote). Contoso Ltd is looking for a data scientist to join its analytics team. The position is 100% remote within the EU. Compensation: 65000 to 80000 EUR annually. Required skills: Python, SQL, scikit-learn, pandas.",
+    "gold": {"title": "Data Scientist", "company": "Contoso Ltd", "location": "EU", "remote": "remote", "salary_min": 65000, "salary_max": 80000, "skills": ["Python", "SQL", "scikit-learn", "pandas"]}
+  },
+  {
+    "id": "jp03",
+    "text": "Fabrikam Inc. seeks a Frontend Developer for its Milan office. Onsite position. Salary EUR 45,000 per year. Must have experience with React, TypeScript and CSS.",
+    "gold": {"title": "Frontend Developer", "company": "Fabrikam Inc.", "location": "Milan", "remote": "onsite", "salary_min": 45000, "salary_max": 45000, "skills": ["React", "TypeScript", "CSS"]}
+  },
+  {
+    "id": "jp04",
+    "text": "Machine Learning Engineer - Adventure Works, Munich (hybrid). Join our ranking team. We offer EUR 85,000-110,000 depending on experience. Tech stack: PyTorch, Kubernetes, Airflow, Python.",
+    "gold": {"title": "Machine Learning Engineer", "company": "Adventure Works", "location": "Munich", "remote": "hybrid", "salary_min": 85000, "salary_max": 110000, "skills": ["PyTorch", "Kubernetes", "Airflow", "Python"]}
+  },
+  {
+    "id": "jp05",
+    "text": "DevOps Engineer wanted at Tailspin Toys, Zurich. This role is onsite at our Zurich headquarters. Salary is CHF 105,000 to 125,000 a year. Skills required: Terraform, AWS, Kubernetes, Linux.",
+    "gold": {"title": "DevOps Engineer", "company": "Tailspin Toys", "location": "Zurich", "remote": "onsite", "salary_min": 105000, "salary_max": 125000, "skills": ["Terraform", "AWS", "Kubernetes", "Linux"]}
+  },
+  {
+    "id": "jp06",
+    "text": "Junior Data Analyst, Wide World Importers, Rome. Hybrid work model (3 days remote). Annual gross salary EUR 32,000. You will use Excel, SQL and Power BI daily.",
+    "gold": {"title": "Junior Data Analyst", "company": "Wide World Importers", "location": "Rome", "remote": "hybrid", "salary_min": 32000, "salary_max": 32000, "skills": ["Excel", "SQL", "Power BI"]}
+  },
+  {
+    "id": "jp07",
+    "text": "Product Manager - Litware Inc. Remote-first company, work from anywhere in Germany. Salary band EUR 70,000-88,000. Looking for experience with Jira, SQL, A/B testing and roadmapping.",
+    "gold": {"title": "Product Manager", "company": "Litware Inc.", "location": "Germany", "remote": "remote", "salary_min": 70000, "salary_max": 88000, "skills": ["Jira", "SQL", "A/B testing", "roadmapping"]}
+  },
+  {
+    "id": "jp08",
+    "text": "Site Reliability Engineer at Proseware, Amsterdam. Onsite with flexible hours. Pay range: EUR 72,000 to EUR 90,000 per year. Stack: Go, Prometheus, Grafana, GCP.",
+    "gold": {"title": "Site Reliability Engineer", "company": "Proseware", "location": "Amsterdam", "remote": "onsite", "salary_min": 72000, "salary_max": 90000, "skills": ["Go", "Prometheus", "Grafana", "GCP"]}
+  },
+  {
+    "id": "jp09",
+    "text": "NLP Engineer (remote). Humongous Insurance builds document-understanding tools and needs an NLP engineer. Fully remote role. Compensation EUR 68,000-82,000. Skills: spaCy, transformers, Python, FastAPI.",
+    "gold": {"title": "NLP Engineer", "company": "Humongous Insurance", "location": "remote", "remote": "remote", "salary_min": 68000, "salary_max": 82000, "skills": ["spaCy", "transformers", "Python", "FastAPI"]}
+  },
+  {
+    "id": "jp10",
+    "text": "QA Automation Engineer, Graphic Design Institute, Turin. Hybrid schedule. The salary range is EUR 40,000-52,000. We test with Playwright, pytest and CI pipelines on GitHub Actions.",
+    "gold": {"title": "QA Automation Engineer", "company": "Graphic Design Institute", "location": "Turin", "remote": "hybrid", "salary_min": 40000, "salary_max": 52000, "skills": ["Playwright", "pytest", "GitHub Actions"]}
+  },
+  {
+    "id": "jp11",
+    "text": "Analytics Engineer at A. Datum Corporation, Lisbon office, hybrid. We pay between EUR 50,000 and EUR 63,000 per year. Daily tools: dbt, Snowflake, SQL, Looker.",
+    "gold": {"title": "Analytics Engineer", "company": "A. Datum Corporation", "location": "Lisbon", "remote": "hybrid", "salary_min": 50000, "salary_max": 63000, "skills": ["dbt", "Snowflake", "SQL", "Looker"]}
+  },
+  {
+    "id": "jp12",
+    "text": "Full-Stack Developer, Cohere Winery, onsite in Bordeaux. Salary: EUR 55,000 gross per year. The app is built with Next.js, Node.js, PostgreSQL and deployed on Vercel.",
+    "gold": {"title": "Full-Stack Developer", "company": "Cohere Winery", "location": "Bordeaux", "remote": "onsite", "salary_min": 55000, "salary_max": 55000, "skills": ["Next.js", "Node.js", "PostgreSQL", "Vercel"]}
+  }
+]

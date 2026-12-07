@@ -1,0 +1,212 @@
+{
+  "backend": "flaky-mock (scripted, seeded)",
+  "n_docs": 12,
+  "valid_at_1": 0.5833,
+  "valid_final": 1.0,
+  "recovered": 1.0,
+  "mean_attempts": 1.42,
+  "field_accuracy_overall": 1.0,
+  "field_accuracy": {
+    "title": 1.0,
+    "company": 1.0,
+    "location": 1.0,
+    "remote": 1.0,
+    "salary_min": 1.0,
+    "salary_max": 1.0,
+    "skills": 1.0
+  },
+  "per_doc": [
+    {
+      "id": "jp01",
+      "success": true,
+      "attempts": 2,
+      "first_try_valid": false,
+      "recovered_by_repair": true,
+      "fields": {
+        "title": true,
+        "company": true,
+        "location": true,
+        "remote": true,
+        "salary_min": true,
+        "salary_max": true,
+        "skills": true
+      }
+    },
+    {
+      "id": "jp02",
+      "success": true,
+      "attempts": 1,
+      "first_try_valid": true,
+      "recovered_by_repair": false,
+      "fields": {
+        "title": true,
+        "company": true,
+        "location": true,
+        "remote": true,
+        "salary_min": true,
+        "salary_max": true,
+        "skills": true
+      }
+    },
+    {
+      "id": "jp03",
+      "success": true,
+      "attempts": 1,
+      "first_try_valid": true,
+      "recovered_by_repair": false,
+      "fields": {
+        "title": true,
+        "company": true,
+        "location": true,
+        "remote": true,
+        "salary_min": true,
+        "salary_max": true,
+        "skills": true
+      }
+    },
+    {
+      "id": "jp04",
+      "success": true,
+      "attempts": 1,
+      "first_try_valid": true,
+      "recovered_by_repair": false,
+      "fields": {
+        "title": true,
+        "company": true,
+        "location": true,
+        "remote": true,
+        "salary_min": true,
+        "salary_max": true,
+        "skills": true
+      }
+    },
+    {
+      "id": "jp05",
+      "success": true,
+      "attempts": 1,
+      "first_try_valid": true,
+      "recovered_by_repair": false,
+      "fields": {
+        "title": true,
+        "company": true,
+        "location": true,
+        "remote": true,
+        "salary_min": true,
+        "salary_max": true,
+        "skills": true
+      }
+    },
+    {
+      "id": "jp06",
+      "success": true,
+      "attempts": 1,
+      "first_try_valid": true,
+      "recovered_by_repair": false,
+      "fields": {
+        "title": true,
+        "company": true,
+        "location": true,
+        "remote": true,
+        "salary_min": true,
+        "salary_max": true,
+        "skills": true
+      }
+    },
+    {
+      "id": "jp07",
+      "success": true,
+      "attempts": 2,
+      "first_try_valid": false,
+      "recovered_by_repair": true,
+      "fields": {
+        "title": true,
+        "company": true,
+        "location": true,
+        "remote": true,
+        "salary_min": true,
+        "salary_max": true,
+        "skills": true
+      }
+    },
+    {
+      "id": "jp08",
+      "success": true,
+      "attempts": 2,
+      "first_try_valid": false,
+      "recovered_by_repair": true,
+      "fields": {
+        "title": true,
+        "company": true,
+        "location": true,
+        "remote": true,
+        "salary_min": true,
+        "salary_max": true,
+        "skills": true
+      }
+    },
+    {
+      "id": "jp09",
+      "success": true,
+      "attempts": 1,
+      "first_try_valid": true,
+      "recovered_by_repair": false,
+      "fields": {
+        "title": true,
+        "company": true,
+        "location": true,
+        "remote": true,
+        "salary_min": true,
+        "salary_max": true,
+        "skills": true
+      }
+    },
+    {
+      "id": "jp10",
+      "success": true,
+      "attempts": 2,
+      "first_try_valid": false,
+      "recovered_by_repair": true,
+      "fields": {
+        "title": true,
+        "company": true,
+        "location": true,
+        "remote": true,
+        "salary_min": true,
+        "salary_max": true,
+        "skills": true
+      }
+    },
+    {
+      "id": "jp11",
+      "success": true,
+      "attempts": 2,
+      "first_try_valid": false,
+      "recovered_by_repair": true,
+      "fields": {
+        "title": true,
+        "company": true,
+        "location": true,
+        "remote": true,
+        "salary_min": true,
+        "salary_max": true,
+        "skills": true
+      }
+    },
+    {
+      "id": "jp12",
+      "success": true,
+      "attempts": 1,
+      "first_try_valid": true,
+      "recovered_by_repair": false,
+      "fields": {
+        "title": true,
+        "company": true,
+        "location": true,
+        "remote": true,
+        "salary_min": true,
+        "salary_max": true,
+        "skills": true
+      }
+    }
+  ]
+}
